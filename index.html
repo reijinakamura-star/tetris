@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>テトリス</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <div id="game-area">
+      <canvas id="board" width="300" height="600"></canvas>
+      <div id="overlay" class="hidden">
+        <div id="overlay-text">GAME OVER</div>
+        <div id="final-score"></div>
+        <button id="restart-btn">もう一度プレイ</button>
+      </div>
+    </div>
+    <div id="sidebar">
+      <div id="next-box">
+        <h3>NEXT</h3>
+        <canvas id="next" width="120" height="120"></canvas>
+      </div>
+      <div id="score-box">
+        <h3>SCORE</h3>
+        <div id="score">0</div>
+      </div>
+      <div id="level-box">
+        <h3>LEVEL</h3>
+        <div id="level">1</div>
+      </div>
+      <div id="lines-box">
+        <h3>LINES</h3>
+        <div id="lines">0</div>
+      </div>
+      <div id="controls">
+        <h3>操作方法</h3>
+        <p>← → 移動</p>
+        <p>↑ 回転</p>
+        <p>↓ 高速落下</p>
+        <p>Space ハードドロップ</p>
+        <p>P 一時停止</p>
+      </div>
+    </div>
+  </div>
+  <div id="mobile-controls">
+    <button id="btn-left">←</button>
+    <button id="btn-rotate">↑</button>
+    <button id="btn-down">↓</button>
+    <button id="btn-right">→</button>
+    <button id="btn-drop">DROP</button>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
